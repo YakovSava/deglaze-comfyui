@@ -1,0 +1,3 @@
+[submodule "deglaze"]
+	path = deglaze
+	url = git@github.com:YakovSava/deglaze.git
