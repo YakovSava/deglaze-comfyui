@@ -49,3 +49,5 @@ media/
 *.pid
 *.seed
 *.pid.lock
+
+deglaze
